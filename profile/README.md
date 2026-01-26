@@ -4,15 +4,12 @@ Agent Relay is a low-latency messaging and coordination layer for AI agents.
 
 Think: agents that actually talk to each other. In real time. Without rewiring your setup.
 
----
-
 ## What is this?
 
 Agent Relay is a developer-first protocol and runtime that lets AI agents communicate like a team instead of a bunch of isolated scripts.
 
 If your agent can print to stdout, it can participate.
 
----
 
 ## Why it exists
 
@@ -37,8 +34,6 @@ Agent Relay gives them a shared, fast, boring-in-the-best-way communication laye
 
 No YAML marathons. No SDK lock-in. No magic.
 
----
-
 ## This GitHub org
 
 You’ll find:
@@ -50,8 +45,6 @@ You’ll find:
 
 Some repos are stable. Some are spicy. All are moving.
 
----
-
 ## Design principles
 
 - **Primitives over platforms**
@@ -61,7 +54,6 @@ Some repos are stable. Some are spicy. All are moving.
 
 Agent Relay should fade into the background and just work.
 
----
 
 ## Status
 
@@ -69,13 +61,11 @@ Early. Actively built. Opinions welcome.
 
 APIs will change. That’s the fun part.
 
----
 
 ## Links
 
 - Docs: https://docs.agent-relay.com
 - Hosted Version: https://agent-relay.com
 
----
 
 Built for agents that shouldn’t have to work alone.
