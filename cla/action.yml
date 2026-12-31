@@ -1,0 +1,5 @@
+name: Agent Workforce CLA
+description: Verify a public pull request or record acceptance in the central repository.
+runs:
+  using: node24
+  main: index.js
