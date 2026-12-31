@@ -14,3 +14,4 @@ jobs:
         with:
           persist-credentials: false
       - run: node --test cla/test/*.js
+      - run: python3 -m unittest discover -s cla/test
